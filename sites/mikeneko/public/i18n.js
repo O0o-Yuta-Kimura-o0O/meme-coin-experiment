@@ -45,6 +45,7 @@
 
   const T = {
     en: {
+      alt_hero: "Koban-chan, a round calico cat, sits with a gold coin balanced on her head.", alt_swim: "Koban-chan swims underwater, paws outstretched, reaching for a gold coin.", alt_cart: "Koban-chan rides in a pink shopping cart with a bow on it, the gold coin on her head.",
       lang_label: "Language",
       brand: "MIKENEKO COIN",
       nav_story: "Story",
@@ -94,6 +95,7 @@
       privacy: "Privacy",
     },
     ja: {
+      alt_hero: "まんまるの三毛猫の小判ちゃんが、頭に金色のコインをのせて座っている。", alt_swim: "小判ちゃんが水の中を泳ぎ、前足をのばして金色のコインをつかもうとしている。", alt_cart: "小判ちゃんが、リボンのついたピンクの買い物カートに乗っている。頭には金色のコイン。",
       lang_label: "言語",
       brand: "三毛猫コイン",
       nav_story: "おはなし",
@@ -143,6 +145,7 @@
       privacy: "プライバシー",
     },
     "zh-Hans": {
+      alt_hero: "圆滚滚的三花猫小判酱坐着，头上顶着一枚金色的硬币。", alt_swim: "小判酱在水中游泳，伸出前爪，想要抓住一枚金色的硬币。", alt_cart: "小判酱坐在系着蝴蝶结的粉色购物车里，头上顶着金色的硬币。",
       lang_label: "语言",
       brand: "MIKENEKO COIN",
       nav_story: "故事",
@@ -192,6 +195,7 @@
       privacy: "隐私",
     },
     "zh-Hant": {
+      alt_hero: "圓滾滾的三花貓小判醬坐著，頭上頂著一枚金色的硬幣。", alt_swim: "小判醬在水中游泳，伸出前爪，想要抓住一枚金色的硬幣。", alt_cart: "小判醬坐在繫著蝴蝶結的粉紅色購物車裡，頭上頂著金色的硬幣。",
       lang_label: "語言",
       brand: "MIKENEKO COIN",
       nav_story: "故事",
@@ -241,6 +245,7 @@
       privacy: "隱私",
     },
     ko: {
+      alt_hero: "동글동글한 삼색 고양이 고반짱이 머리에 금빛 코인을 올린 채 앉아 있다.", alt_swim: "고반짱이 물속을 헤엄치며 앞발을 뻗어 금빛 코인을 잡으려 한다.", alt_cart: "고반짱이 리본이 달린 분홍색 쇼핑 카트에 타고 있다. 머리 위에는 금빛 코인.",
       lang_label: "언어",
       brand: "MIKENEKO COIN",
       nav_story: "이야기",
@@ -290,6 +295,7 @@
       privacy: "개인정보",
     },
     es: {
+      alt_hero: "Koban-chan, una gata tricolor redondita, está sentada con una moneda de oro en equilibrio sobre la cabeza.", alt_swim: "Koban-chan nada bajo el agua con las patas estiradas para alcanzar una moneda de oro.", alt_cart: "Koban-chan va en un carrito de compras rosa con un lazo, con la moneda de oro sobre la cabeza.",
       lang_label: "Idioma",
       brand: "MIKENEKO COIN",
       nav_story: "Historia",
@@ -339,6 +345,7 @@
       privacy: "Privacidad",
     },
     pt: {
+      alt_hero: "Koban-chan, uma gata tricolor redondinha, está sentada com uma moeda de ouro equilibrada na cabeça.", alt_swim: "Koban-chan nada debaixo d'água com as patas esticadas, tentando alcançar uma moeda de ouro.", alt_cart: "Koban-chan anda num carrinho de compras cor-de-rosa com um laço, com a moeda de ouro na cabeça.",
       lang_label: "Idioma",
       brand: "MIKENEKO COIN",
       nav_story: "História",
@@ -388,6 +395,7 @@
       privacy: "Privacidade",
     },
     fr: {
+      alt_hero: "Koban-chan, une chatte tricolore toute ronde, est assise avec une pièce d'or en équilibre sur la tête.", alt_swim: "Koban-chan nage sous l'eau, les pattes tendues vers une pièce d'or.", alt_cart: "Koban-chan est assise dans un caddie rose orné d'un nœud, la pièce d'or sur la tête.",
       lang_label: "Langue",
       brand: "MIKENEKO COIN",
       nav_story: "Histoire",
@@ -437,6 +445,7 @@
       privacy: "Confidentialité",
     },
     de: {
+      alt_hero: "Koban-chan, eine kugelrunde Glückskatze, sitzt da und balanciert eine Goldmünze auf dem Kopf.", alt_swim: "Koban-chan schwimmt unter Wasser und streckt die Pfoten nach einer Goldmünze aus.", alt_cart: "Koban-chan fährt in einem rosa Einkaufswagen mit Schleife, die Goldmünze auf dem Kopf.",
       lang_label: "Sprache",
       brand: "MIKENEKO COIN",
       nav_story: "Geschichte",
@@ -486,6 +495,7 @@
       privacy: "Datenschutz",
     },
     ru: {
+      alt_hero: "Кобан-тян, круглая трёхцветная кошка, сидит с золотой монеткой на голове.", alt_swim: "Кобан-тян плывёт под водой, вытянув лапки к золотой монетке.", alt_cart: "Кобан-тян едет в розовой тележке для покупок с бантом, на голове у неё золотая монетка.",
       lang_label: "Язык",
       brand: "MIKENEKO COIN",
       nav_story: "История",
@@ -535,6 +545,7 @@
       privacy: "Конфиденциальность",
     },
     tr: {
+      alt_hero: "Yuvarlak, üç renkli bir kedi olan Koban-chan, başında dengede duran altın bir sikkeyle oturuyor.", alt_swim: "Koban-chan su altında yüzüyor, patilerini altın bir sikkeye uzatıyor.", alt_cart: "Koban-chan, fiyonklu pembe bir alışveriş arabasında gidiyor; başında altın sikke.",
       lang_label: "Dil",
       brand: "MIKENEKO COIN",
       nav_story: "Hikâye",
@@ -584,6 +595,7 @@
       privacy: "Gizlilik",
     },
     vi: {
+      alt_hero: "Koban-chan, cô mèo tam thể tròn xoe, ngồi với một đồng xu vàng trên đầu.", alt_swim: "Koban-chan bơi dưới nước, duỗi chân ra để với lấy một đồng xu vàng.", alt_cart: "Koban-chan ngồi trong chiếc xe đẩy mua sắm màu hồng có thắt nơ, đồng xu vàng trên đầu.",
       lang_label: "Ngôn ngữ",
       brand: "MIKENEKO COIN",
       nav_story: "Câu chuyện",
@@ -633,6 +645,7 @@
       privacy: "Quyền riêng tư",
     },
     id: {
+      alt_hero: "Koban-chan, kucing belang tiga yang bulat, duduk dengan koin emas di atas kepalanya.", alt_swim: "Koban-chan berenang di bawah air, menjulurkan kakinya untuk meraih koin emas.", alt_cart: "Koban-chan naik kereta belanja merah muda berpita, dengan koin emas di atas kepalanya.",
       lang_label: "Bahasa",
       brand: "MIKENEKO COIN",
       nav_story: "Kisah",
@@ -704,6 +717,10 @@
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const value = t(el.dataset.i18n);
       if (value) el.innerHTML = value;
+    });
+    document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+      const value = t(el.dataset.i18nAlt);
+      if (value) el.alt = value;
     });
     document.querySelectorAll("[data-i18n-day]").forEach((el) => {
       el.textContent = t("day").replace("{d}", el.dataset.i18nDay);

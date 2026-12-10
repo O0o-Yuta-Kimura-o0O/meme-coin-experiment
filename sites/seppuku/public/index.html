@@ -41,7 +41,7 @@
   <main id="top">
     <section class="hero">
       <figure class="hero-figure">
-        <img src="hero.webp" alt="A samurai in white kneels on a tatami before a folding screen of plum blossoms, attended by retainers, as petals fall." fetchpriority="high" width="1672" height="941">
+        <img src="hero.webp" alt="A samurai in white kneels on a tatami before a folding screen of plum blossoms, attended by retainers, as petals fall." data-i18n-alt="alt_hero" fetchpriority="high" width="1672" height="941">
       </figure>
       <div class="hero-text">
         <p class="eyebrow"><span class="coin-name">SEPPUKU COIN ($SEPPUKU)</span><span data-i18n="eyebrow">a conceptual meme coin (cryptocurrency) on Base</span></p>
@@ -63,7 +63,7 @@
     </section>
 
     <section id="story" class="section prose">
-      <p class="label">§1 &nbsp; Story <span class="ja-sub" lang="ja">物語</span></p>
+      <h2 class="label" lang="en">§1 &nbsp; Story <span class="ja-sub" lang="ja">物語</span></h2>
       <p class="lead" data-i18n="lead">For thirty years, he lived with one conjecture.</p>
       <p data-i18n="p1">He knew its every corner. He had named his failed approaches like old friends. Then, one quiet morning, a machine posted the proof. It was eleven pages long. It was correct. It was, he had to admit, elegant.</p>
       <p data-i18n="p2">He dressed in white. He knelt on the tatami. The blade lay before him, as tradition demands.</p>
@@ -76,7 +76,7 @@
     </section>
 
     <section id="definitions" class="section">
-      <p class="label">§2 &nbsp; Definitions <span class="ja-sub" lang="ja">定義</span></p>
+      <h2 class="label" lang="en">§2 &nbsp; Definitions <span class="ja-sub" lang="ja">定義</span></h2>
       <dl class="defs">
         <div><dt>Definition 1 <span>(Supply)</span></dt><dd data-i18n="def1"><b>1,000,000,000</b> tokens, minted once. No further mint exists.</dd></div>
         <div><dt>Definition 2 <span>(Distribution)</span></dt><dd data-i18n="def2"><b>90%</b> liquidity — placed in the trading pool and <b>locked forever</b>. No one, not even the team, can take the coins or funds out of the pool directly; they move only when someone buys or sells in this pool.<br><b>5%</b> team — <b>unlocked little by little, by halving</b>: half after 90 days, then half of the remainder every 180 days.<br><b>5%</b> community</dd></div>
@@ -85,12 +85,12 @@
     </section>
 
     <figure class="portrait">
-      <img src="son.webp" alt="A boy in formal hakama and round glasses stands with hands on hips before a folding screen of plum blossoms." width="1024" height="1536" loading="lazy">
+      <img src="son.webp" alt="A boy in formal hakama and round glasses stands with hands on hips before a folding screen of plum blossoms." data-i18n-alt="alt_son" width="1024" height="1536" loading="lazy">
       <figcaption lang="ja"><span>父　桝 柿左衛門</span><span>子　桝 柿太郎</span></figcaption>
     </figure>
 
     <section id="lemma" class="section">
-      <p class="label">§3 &nbsp; Lemma <span class="ja-sub" lang="ja">半減期</span></p>
+      <h2 class="label" lang="en">§3 &nbsp; Lemma <span class="ja-sub" lang="ja">半減期</span></h2>
       <p class="statement"><b>Lemma (Halving).</b> <span data-i18n="lemma">Let <i>T</i> be the team allocation. After the <i>n</i>-th halving, the unlocked amount is</span></p>
       <p class="formula"><i>V</i>(<i>n</i>) = <i>T</i> · (1 − 2<sup>−<i>n</i></sup>), &nbsp; 1 ≤ <i>n</i> &lt; 8, &nbsp;&nbsp; <i>V</i>(8) = <i>T</i>.</p>
       <p class="statement"><i>Proof.</i> <span data-i18n="proof">Written in the contract, verifiable by anyone. The first halving comes 90 days after launch; each subsequent one, 180 days later.</span> <span class="qed">∎</span></p>
@@ -105,7 +105,7 @@
     </section>
 
     <section id="buy" class="section">
-      <p class="label">§4 &nbsp; Construction <span class="ja-sub" lang="ja">入手方法</span></p>
+      <h2 class="label" lang="en">§4 &nbsp; Construction <span class="ja-sub" lang="ja">入手方法</span></h2>
       <ol class="steps">
         <li data-i18n="step1"><b>A wallet.</b> Coinbase Wallet, MetaMask, Rabby — anything that supports Base.</li>
         <li data-i18n="step2"><b>ETH on Base.</b> Withdraw from an exchange to the Base network, or bridge from Ethereum.</li>
@@ -114,13 +114,13 @@
     </section>
 
     <section id="experiment" class="section">
-      <p class="label">§5 &nbsp; Experiment <span class="ja-sub" lang="ja">社会実験</span></p>
+      <h2 class="label" lang="en">§5 &nbsp; Experiment <span class="ja-sub" lang="ja">社会実験</span></h2>
       <p data-i18n="experiment">SEPPUKU COIN is also part of an open research project on how <strong>differences between coins</strong> — such as their names, stories and the way they are run — shape meme coin markets. Market data, social metrics and anonymized site analytics are recorded and will be published.</p>
       <!-- リポジトリ公開後: リンクを追加 -->
     </section>
 
     <section class="section remark">
-      <p class="label">Remark <span class="ja-sub" lang="ja">注意事項</span></p>
+      <h2 class="label" lang="en">Remark <span class="ja-sub" lang="ja">注意事項</span></h2>
       <p data-i18n="remark">SEPPUKU COIN is a meme coin with no intrinsic value and no expectation of financial return. There is no promise, roadmap or profit sharing, and its price can go to zero. Nothing here is investment advice. Only spend what you can afford to lose, and follow the laws of where you live.</p>
       <p data-i18n="support">If you are struggling, please talk to someone you trust or a local support line. This work is about letting go of pride — never of life.</p>
     </section>
@@ -138,13 +138,22 @@
   <script>
     const ca = document.getElementById("ca");
     const btn = document.getElementById("copy-ca");
+    // 読み上げソフトに「コピーしました」を伝える（画面には出さない）
+    const status = document.createElement("p");
+    status.className = "sr-only";
+    status.setAttribute("role", "status");
+    btn.after(status);
     if (ca.dataset.address) {
       btn.disabled = false;
       btn.addEventListener("click", async () => {
         try {
           await navigator.clipboard.writeText(ca.dataset.address);
           btn.textContent = window.skT ? skT("copied") : "Copied";
-          setTimeout(() => (btn.textContent = window.skT ? skT("copy") : "Copy"), 1500);
+          status.textContent = btn.textContent;
+          setTimeout(() => {
+            btn.textContent = window.skT ? skT("copy") : "Copy";
+            status.textContent = "";
+          }, 1500);
         } catch {}
       });
     }

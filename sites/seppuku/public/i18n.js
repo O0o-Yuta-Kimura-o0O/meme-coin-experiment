@@ -42,6 +42,7 @@
 
   const T = {
     en: {
+      alt_hero: "A samurai in white kneels on a tatami before a folding screen of plum blossoms, attended by retainers, as petals fall.", alt_son: "A boy in formal hakama and round glasses stands with hands on hips before a folding screen of plum blossoms.",
       lang_label: "Language",
       nav_story: "Story", nav_defs: "Definitions", nav_halving: "Halving", nav_acquire: "Acquire",
       eyebrow: "a conceptual meme coin (cryptocurrency) on Base",
@@ -68,6 +69,7 @@
       privacy: "Privacy",
     },
     ja: {
+      alt_hero: "白装束の侍が、梅の花の屏風の前で畳に正座している。家臣たちが控え、花びらが舞い落ちている。", alt_son: "袴の正装に丸眼鏡の少年が、梅の花の屏風の前で腰に手を当てて立っている。",
       lang_label: "言語",
       nav_story: "物語", nav_defs: "定義", nav_halving: "半減期", nav_acquire: "入手方法",
       eyebrow: "Base 上のコンセプチュアル・ミームコイン（暗号通貨）",
@@ -94,6 +96,7 @@
       privacy: "プライバシー",
     },
     "zh-Hans": {
+      alt_hero: "一位身穿白衣的武士跪坐在榻榻米上，身后是绘有梅花的屏风，家臣在旁侍候，花瓣飘落。", alt_son: "一个身穿正式袴装、戴着圆眼镜的男孩，双手叉腰，站在绘有梅花的屏风前。",
       lang_label: "语言",
       nav_story: "故事", nav_defs: "定义", nav_halving: "减半", nav_acquire: "获取",
       eyebrow: "Base 链上的概念艺术模因币（加密货币）",
@@ -120,6 +123,7 @@
       privacy: "隐私",
     },
     "zh-Hant": {
+      alt_hero: "一位身穿白衣的武士跪坐在榻榻米上，身後是繪有梅花的屏風，家臣在旁侍候，花瓣飄落。", alt_son: "一個身穿正式袴裝、戴著圓眼鏡的男孩，雙手叉腰，站在繪有梅花的屏風前。",
       lang_label: "語言",
       nav_story: "故事", nav_defs: "定義", nav_halving: "減半", nav_acquire: "取得",
       eyebrow: "Base 鏈上的概念藝術迷因幣（加密貨幣）",
@@ -146,6 +150,7 @@
       privacy: "隱私",
     },
     ko: {
+      alt_hero: "흰 옷을 입은 사무라이가 매화 병풍 앞 다다미 위에 무릎을 꿇고 앉아 있고, 가신들이 곁을 지키며 꽃잎이 흩날린다.", alt_son: "하카마 정장에 동그란 안경을 쓴 소년이 매화 병풍 앞에서 허리에 손을 얹고 서 있다.",
       lang_label: "언어",
       nav_story: "이야기", nav_defs: "정의", nav_halving: "반감기", nav_acquire: "구매 방법",
       eyebrow: "Base 위의 콘셉추얼 밈코인(암호화폐)",
@@ -172,6 +177,7 @@
       privacy: "개인정보",
     },
     es: {
+      alt_hero: "Un samurái vestido de blanco, arrodillado sobre un tatami ante un biombo de flores de ciruelo, acompañado de sus servidores, mientras caen pétalos.", alt_son: "Un niño con hakama formal y gafas redondas, de pie y con las manos en la cintura ante un biombo de flores de ciruelo.",
       lang_label: "Idioma",
       nav_story: "Historia", nav_defs: "Definiciones", nav_halving: "Halving", nav_acquire: "Cómo obtener",
       eyebrow: "una meme coin conceptual (criptomoneda) en Base",
@@ -198,6 +204,7 @@
       privacy: "Privacidad",
     },
     pt: {
+      alt_hero: "Um samurai vestido de branco ajoelhado num tatame diante de um biombo de flores de ameixeira, acompanhado de seus servos, enquanto caem pétalas.", alt_son: "Um menino de hakama formal e óculos redondos, de pé com as mãos na cintura diante de um biombo de flores de ameixeira.",
       lang_label: "Idioma",
       nav_story: "História", nav_defs: "Definições", nav_halving: "Halving", nav_acquire: "Como obter",
       eyebrow: "uma meme coin conceitual (criptomoeda) na Base",
@@ -224,6 +231,7 @@
       privacy: "Privacidade",
     },
     fr: {
+      alt_hero: "Un samouraï vêtu de blanc, agenouillé sur un tatami devant un paravent aux fleurs de prunier, entouré de ses serviteurs, tandis que tombent des pétales.", alt_son: "Un garçon en hakama de cérémonie et lunettes rondes, debout, les mains sur les hanches, devant un paravent aux fleurs de prunier.",
       lang_label: "Langue",
       nav_story: "Histoire", nav_defs: "Définitions", nav_halving: "Halving", nav_acquire: "Se procurer",
       eyebrow: "un memecoin conceptuel (cryptomonnaie) sur Base",
@@ -250,6 +258,7 @@
       privacy: "Confidentialité",
     },
     de: {
+      alt_hero: "Ein weiß gekleideter Samurai kniet auf einer Tatami-Matte vor einem Wandschirm mit Pflaumenblüten, begleitet von Gefolgsleuten, während Blütenblätter fallen.", alt_son: "Ein Junge in festlichem Hakama und mit runder Brille steht, die Hände in die Hüften gestemmt, vor einem Wandschirm mit Pflaumenblüten.",
       lang_label: "Sprache",
       nav_story: "Geschichte", nav_defs: "Definitionen", nav_halving: "Halving", nav_acquire: "Erwerben",
       eyebrow: "ein konzeptueller Memecoin (Kryptowährung) auf Base",
@@ -276,6 +285,7 @@
       privacy: "Datenschutz",
     },
     ru: {
+      alt_hero: "Самурай в белом стоит на коленях на татами перед ширмой с цветами сливы; рядом слуги, падают лепестки.", alt_son: "Мальчик в парадных хакама и круглых очках стоит, уперев руки в бока, перед ширмой с цветами сливы.",
       lang_label: "Язык",
       nav_story: "История", nav_defs: "Определения", nav_halving: "Халвинг", nav_acquire: "Как приобрести",
       eyebrow: "концептуальный мемкоин (криптовалюта) в сети Base",
@@ -302,6 +312,7 @@
       privacy: "Конфиденциальность",
     },
     tr: {
+      alt_hero: "Beyazlar içindeki bir samuray, erik çiçekli bir paravanın önünde tatamiye diz çökmüş; yanında hizmetkârları var, yapraklar dökülüyor.", alt_son: "Resmî hakama giymiş, yuvarlak gözlüklü bir çocuk, erik çiçekli bir paravanın önünde ellerini beline koymuş duruyor.",
       lang_label: "Dil",
       nav_story: "Hikâye", nav_defs: "Tanımlar", nav_halving: "Halving", nav_acquire: "Nasıl alınır",
       eyebrow: "Base üzerinde kavramsal bir meme coin (kripto para)",
@@ -328,6 +339,7 @@
       privacy: "Gizlilik",
     },
     vi: {
+      alt_hero: "Một samurai mặc đồ trắng quỳ trên chiếu tatami trước tấm bình phong vẽ hoa mơ, có các gia thần hầu cận, cánh hoa rơi lả tả.", alt_son: "Một cậu bé mặc hakama trang trọng, đeo kính tròn, đứng chống nạnh trước tấm bình phong vẽ hoa mơ.",
       lang_label: "Ngôn ngữ",
       nav_story: "Câu chuyện", nav_defs: "Định nghĩa", nav_halving: "Halving", nav_acquire: "Cách sở hữu",
       eyebrow: "một meme coin ý niệm (tiền mã hóa) trên Base",
@@ -354,6 +366,7 @@
       privacy: "Quyền riêng tư",
     },
     id: {
+      alt_hero: "Seorang samurai berpakaian putih berlutut di atas tatami di depan sekat lipat bergambar bunga plum, didampingi para pengikutnya, sementara kelopak bunga berjatuhan.", alt_son: "Seorang anak laki-laki berhakama resmi dan berkacamata bulat berdiri berkacak pinggang di depan sekat lipat bergambar bunga plum.",
       lang_label: "Bahasa",
       nav_story: "Kisah", nav_defs: "Definisi", nav_halving: "Halving", nav_acquire: "Cara mendapatkan",
       eyebrow: "meme coin konseptual (mata uang kripto) di Base",
@@ -402,6 +415,10 @@
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const value = t(el.dataset.i18n);
       if (value) el.innerHTML = value;
+    });
+    document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+      const value = t(el.dataset.i18nAlt);
+      if (value) el.alt = value;
     });
     document.querySelectorAll("[data-i18n-day]").forEach((el) => {
       el.textContent = t("day").replace("{d}", el.dataset.i18nDay);

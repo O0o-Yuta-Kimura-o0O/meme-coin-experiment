@@ -2,13 +2,13 @@
    フォントは外部から読み込まない（閲覧者の IP をフォント配信元に渡さないため）。端末にある丸ゴシックを使う。 */
 :root {
   --pink: #f4a3c4;
-  --pink-deep: #e0709f;
+  --pink-deep: #b83f73; /* 白地で 5.2:1（WCAG AA）。もとは #e0709f */
   --pink-soft: #ffd9e8;
   --pink-pale: #fff0f6;
   --white: #ffffff;
   --cream: #fffaf4;
   --ink: #6e4a5c;
-  --ink-soft: #9a7487;
+  --ink-soft: #7a5567; /* もとは #9a7487 */
   --gold: #f3c75a;
   --mint: #d5f2e7;
   --lav: #ece2ff;
@@ -81,7 +81,7 @@ a { color: var(--pink-deep); }
 h1 { margin: 0; line-height: 1.1; }
 .title { display: block; font-size: clamp(2.6rem, 7vw, 5rem); color: var(--pink-deep); letter-spacing: .01em; font-weight: 900;
   text-shadow: 3px 3px 0 var(--white), 6px 6px 0 var(--pink-soft); }
-.title-sub { display: inline-block; margin-top: 12px; font-size: 1rem; font-weight: 800; color: var(--white); background: var(--pink); padding: 4px 14px; border-radius: 999px; letter-spacing: .06em; }
+.title-sub { display: inline-block; margin-top: 12px; font-size: 1rem; font-weight: 800; color: var(--white); background: var(--pink-deep); padding: 4px 14px; border-radius: 999px; letter-spacing: .06em; }
 .tagline { font-size: clamp(1.3rem, 3vw, 1.8rem); font-weight: 800; margin: 20px 0 28px; color: var(--ink); }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn {
@@ -90,7 +90,7 @@ h1 { margin: 0; line-height: 1.1; }
   box-shadow: 0 4px 0 var(--pink-soft); transition: transform .15s, box-shadow .15s;
 }
 .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--pink-soft); }
-.btn.primary { background: var(--pink-deep); border-color: var(--pink-deep); color: var(--white); box-shadow: 0 4px 0 #c45a86; }
+.btn.primary { background: var(--pink-deep); border-color: var(--pink-deep); color: var(--white); box-shadow: 0 4px 0 #8a2f57; }
 .btn[aria-disabled="true"] { opacity: .6; pointer-events: none; }
 .hero-cat { position: relative; z-index: 1; margin: 0; justify-self: start; width: min(460px, 100%); }
 .hero-cat img { width: 100%; filter: drop-shadow(0 18px 24px rgba(224, 112, 159, .25)); }
@@ -165,7 +165,7 @@ h3 { font-size: 1.2rem; margin: 48px 0 16px; }
 .halving li { display: grid; grid-template-columns: 7.5em 1fr 4.5em; align-items: center; gap: 12px; font-weight: 700; font-size: .92rem; }
 .halving li::after { content: ""; grid-column: 2; grid-row: 1; height: 14px; border-radius: 999px;
   background: linear-gradient(90deg, var(--pink) var(--p), var(--pink-pale) var(--p)); }
-.halving li b { grid-column: 3; text-align: right; color: var(--pink-deep); }
+.halving li b { grid-column: 3; text-align: right; color: #8a2f57; }
 
 /* ---------- 入手方法・注意 ---------- */
 .steps { counter-reset: s; list-style: none; padding: 0; display: grid; gap: 14px; }
@@ -239,7 +239,7 @@ h3 { font-size: 1.2rem; margin: 48px 0 16px; }
 :root {
   --bg: #ffe6f0;
   --band: #ffd3e4;
-  --rose: #d9679a;
+  --rose: #b04273; /* 白い文字で 5.4:1。もとは #d9679a */
 }
 body { background: var(--bg); }
 
@@ -262,7 +262,7 @@ body { background: var(--bg); }
 
 .proverb { background: var(--rose); color: var(--white); }
 .proverb .big { color: var(--white); }
-.proverb .small { color: rgba(255, 255, 255, .92); }
+.proverb .small { color: var(--white); }
 .proverb::before, .proverb::after { color: rgba(255, 255, 255, .8); }
 
 .art.swim { outline-color: var(--pink); }
@@ -286,7 +286,7 @@ body { background: var(--bg); }
 .halving li::after { background: linear-gradient(90deg, var(--pink-deep) var(--p), var(--white) var(--p)); }
 
 .steps li { background: var(--white); }
-.remark { color: var(--ink); opacity: .85; }
+.remark { color: var(--ink); }
 
 .footer { background: var(--rose); color: var(--white); }
 .footer a { color: var(--white); }
@@ -300,3 +300,6 @@ body { background: var(--bg); }
   .lang select { max-width: 9em; }
 }
 .steps li, .card { min-width: 0; overflow-wrap: anywhere; }
+
+/* キーボードで操作するときの枠線（WCAG 2.4.7） */
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }

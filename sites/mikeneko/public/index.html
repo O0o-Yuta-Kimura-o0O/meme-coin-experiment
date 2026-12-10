@@ -61,7 +61,7 @@
         </div>
       </div>
       <figure class="hero-cat">
-        <img src="kobanchan.webp" alt="Koban-chan, a round calico cat, sits with a gold coin balanced on her head." width="900" height="942" fetchpriority="high">
+        <img src="kobanchan.webp" alt="Koban-chan, a round calico cat, sits with a gold coin balanced on her head." data-i18n-alt="alt_hero" width="900" height="942" fetchpriority="high">
       </figure>
       <svg class="ribbon" viewBox="0 0 400 120" aria-hidden="true">
         <path d="M200 60 C150 10 90 10 92 48 C94 80 150 80 200 60 Z" />
@@ -103,7 +103,7 @@
       </div>
 
       <figure class="art swim" data-parallax>
-        <img src="swim.webp" alt="Koban-chan swims underwater, paws outstretched, reaching for a gold coin." width="1536" height="1024" loading="lazy">
+        <img src="swim.webp" alt="Koban-chan swims underwater, paws outstretched, reaching for a gold coin." data-i18n-alt="alt_swim" width="1536" height="1024" loading="lazy">
         <div class="bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
       </figure>
 
@@ -112,7 +112,7 @@
       </div>
 
       <figure class="art cart">
-        <img src="cart.webp" alt="Koban-chan rides in a pink shopping cart with a bow on it, the gold coin on her head." width="820" height="1019" loading="lazy">
+        <img src="cart.webp" alt="Koban-chan rides in a pink shopping cart with a bow on it, the gold coin on her head." data-i18n-alt="alt_cart" width="820" height="1019" loading="lazy">
       </figure>
 
       <div class="chapter">
@@ -152,7 +152,7 @@
     </section>
 
     <section id="buy" class="section buy">
-      <p class="label"><span data-i18n="buy_label">How to get</span> <span class="paw" aria-hidden="true"></span></p>
+      <h2 class="label"><span data-i18n="buy_label">How to get</span> <span class="paw" aria-hidden="true"></span></h2>
       <ol class="steps">
         <li data-i18n="step1"><b>A wallet.</b> Coinbase Wallet, MetaMask, Rabby — anything that supports Base.</li>
         <li data-i18n="step2"><b>ETH on Base.</b> Withdraw from an exchange to the Base network, or bridge from Ethereum.</li>
@@ -161,7 +161,7 @@
     </section>
 
     <section id="experiment" class="section experiment">
-      <p class="label"><span data-i18n="exp_label">Experiment</span> <span class="paw" aria-hidden="true"></span></p>
+      <h2 class="label"><span data-i18n="exp_label">Experiment</span> <span class="paw" aria-hidden="true"></span></h2>
       <p data-i18n="experiment">MIKENEKO COIN is also part of an open research project on how <strong>differences between coins</strong> — such as their names, stories and the way they are run — shape meme coin markets. Market data, social metrics and anonymized site analytics are recorded and will be published. We do not store names, email addresses or IP addresses themselves, and we do not use cookies.</p>
     </section>
 
@@ -187,13 +187,22 @@
   <script>
     const ca = document.getElementById("ca");
     const btn = document.getElementById("copy-ca");
+    // 読み上げソフトに「コピーしました」を伝える（画面には出さない）
+    const status = document.createElement("p");
+    status.className = "sr-only";
+    status.setAttribute("role", "status");
+    btn.after(status);
     if (ca.dataset.address) {
       btn.disabled = false;
       btn.addEventListener("click", async () => {
         try {
           await navigator.clipboard.writeText(ca.dataset.address);
           btn.textContent = window.skT ? skT("copied") : "Copied";
-          setTimeout(() => (btn.textContent = window.skT ? skT("copy") : "Copy"), 1500);
+          status.textContent = btn.textContent;
+          setTimeout(() => {
+            btn.textContent = window.skT ? skT("copy") : "Copy";
+            status.textContent = "";
+          }, 1500);
         } catch {}
       });
     }
