@@ -76,3 +76,6 @@ id,received_at,event_at,elapsed_ms,session_id,visitor,country,device,os,browser,
 1510,2026-12-10T11:48:38.239Z,2026-12-10T11:48:37.875Z,44636,54340ebf-4ed5-4364-ab15-52e47149f88d,4a052d0b3352d04c,JP,mobile,android,chrome,line,scroll,/,,"{""pct"":100}"
 1511,2026-12-10T11:48:43.684Z,2026-12-10T11:48:43.684Z,50478,54340ebf-4ed5-4364-ab15-52e47149f88d,4a052d0b3352d04c,JP,mobile,android,chrome,line,hidden,/,,"{""visible_ms"":50477}"
 1512,2026-12-10T13:48:00.625Z,2026-12-10T13:48:00.625Z,406,02680350-bbbc-4679-aded-ae126d5402ed,aec1943765418228,FR,bot,linux,chrome,,hidden,/,,"{""visible_ms"":396}"
+1513,2026-12-10T21:34:33.525Z,2026-12-10T21:34:30.174Z,15,0caa8ae0-9408-476d-bcfe-e3eec3b73c62,4a052d0b3352d04c,JP,mobile,android,chrome,line,view,/,,"{""lang"":""ja-JP"",""page_lang"":""ja"",""w"":384}"
+1514,2026-12-10T21:34:33.525Z,2026-12-10T21:34:33.525Z,3365,0caa8ae0-9408-476d-bcfe-e3eec3b73c62,4a052d0b3352d04c,JP,mobile,android,chrome,line,hidden,/,,"{""visible_ms"":3350}"
+1515,2026-12-10T21:34:34.279Z,2026-12-10T21:34:34.279Z,4114,0caa8ae0-9408-476d-bcfe-e3eec3b73c62,4a052d0b3352d04c,JP,mobile,android,chrome,line,leave,/,,"{""visible_ms"":3350}"
