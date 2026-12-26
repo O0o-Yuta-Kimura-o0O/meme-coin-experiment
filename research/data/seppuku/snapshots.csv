@@ -181,3 +181,6 @@ timestamp_utc,source,metric,value
 2026-12-26T05:46:58Z,geckoterminal,liquidity_usd,0.5720839996
 2026-12-26T05:46:58Z,geckoterminal,volume_24h_usd,0
 2026-12-26T05:46:58Z,geckoterminal,holders,5
+2026-12-26T12:55:47Z,geckoterminal,liquidity_usd,0.5720839996
+2026-12-26T12:55:47Z,geckoterminal,volume_24h_usd,0
+2026-12-26T12:55:47Z,geckoterminal,holders,5
